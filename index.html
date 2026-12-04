@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>套房空間 3D 遊走</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="app"></div>
+<div id="ui">
+  <div id="labels"></div>
+  <div id="cross"></div>
+  <div id="hint"></div>
+  <canvas id="mini" width="244" height="244"></canvas>
+  <div id="hud"></div>
+  <div id="help">
+    <b>操作說明</b>
+    <div>W A S D／方向鍵：移動　Shift：快走</div>
+    <div>滑鼠：轉視角　Esc：放開滑鼠</div>
+    <div>E 或 左鍵：開關櫃門／抽屜／拉門／玻璃拉門／浴室門／大門</div>
+    <div>1–6：快速到 玄關、衣櫃、書桌、床區、廚房（自動開拉門）、全景</div>
+    <div>T：自動導覽（空白鍵暫停）　M：小地圖　L：標籤（房間／全部／關）</div>
+    <div>Q：畫質（高／中／低）　F：顯示 FPS　H：隱藏說明</div>
+  </div>
+  <div id="start">
+    <div class="card">
+      <h1>套房空間 3D 遊走</h1>
+      <p>場景：系統櫃施工圖建模的 v4 場景（公尺，眼高 155 cm）；抽屜為中空盒體，所有門片／抽屜開到底都不穿模。<br>櫃體外觀白色烤漆、內部美耐皿木心板；廚房櫃內外美耐皿；斜邊把手。</p>
+      <p class="go">點一下開始參觀</p>
+      <p class="small">WASD 移動 · 滑鼠看 · E 開櫃門 · T 自動導覽 · H 說明<br>未標示於圖面的門窗、床、浴室設備為推測示意，詳見 README_zh.md</p>
+    </div>
+  </div>
+</div>
+<script src="assets/scene_glb.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>

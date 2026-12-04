@@ -1,0 +1,9 @@
+# Exclude internal notes, screenshots, and unbundled sources from public repo
+/shots/
+/src/
+/clip_check.md
+/dimensions.md
+/fable_review.md
+/README_zh.md
+.DS_Store
+Thumbs.db
